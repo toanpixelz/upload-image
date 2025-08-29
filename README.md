@@ -396,7 +396,4 @@ For support and questions:
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) for version history and updates.
-
-
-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
+See [CHANGELOG.md](CHANGELOG.md) for version history and updates
